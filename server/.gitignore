@@ -1,0 +1,6 @@
+.env
+/target
+/dist
+/backups
+.vscode
+/scripts
